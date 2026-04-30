@@ -1,0 +1,17 @@
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.Service.deps.json
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.Service.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.Service.pdb
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.AssemblyInfoInputs.cache
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.AssemblyInfo.cs
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.csproj.CoreCompileInputs.cache
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\refint\TaskApp.Service.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.pdb
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\ref\TaskApp.Service.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.DAL.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.Model.dll
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.DAL.pdb
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\bin\Debug\net10.0\TaskApp.Model.pdb
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp.Service.csproj.AssemblyReference.cache
+D:\C#Programming\TaskAppWebAPISoln\TaskApp.Service\obj\Debug\net10.0\TaskApp..63991529.Up2Date

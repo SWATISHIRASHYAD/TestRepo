@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#Programming\\TaskAppWebAPISoln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|d:\\c#programming\\taskappwebapisoln\\taskappwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|solutionrelative:taskappwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|solutionrelative:taskapp.service\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|d:\\c#programming\\taskappwebapisoln\\taskappwebapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|solutionrelative:taskappwebapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.dal\\taskapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|solutionrelative:taskapp.dal\\taskapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.model\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|solutionrelative:taskapp.model\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.model\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|solutionrelative:taskapp.model\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|solutionrelative:taskapp.model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.service\\taskapp.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|solutionrelative:taskapp.service\\taskapp.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.model\\taskapp.model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|solutionrelative:taskapp.model\\taskapp.model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F1592B5-9D0B-D1F4-7E72-4613C22886C3}|TaskApp.Model\\TaskApp.Model.csproj|solutionrelative:taskapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|d:\\c#programming\\taskappwebapisoln\\taskappwebapi\\taskappwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|solutionrelative:taskappwebapi\\taskappwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.dal\\taskapp.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|solutionrelative:taskapp.dal\\taskapp.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|d:\\c#programming\\taskappwebapisoln\\taskappwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37710003-4E95-19CF-7A39-569DCBC78B0C}|TaskAppWebAPI\\TaskAppWebAPI.csproj|solutionrelative:taskappwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC0E3B9C-B72B-928A-5897-A6CFE3AADD57}|TaskApp.Service\\TaskApp.Service.csproj|solutionrelative:taskapp.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|solutionrelative:taskapp.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|d:\\c#programming\\taskappwebapisoln\\taskapp.dal\\migrations\\20260411085137_taskappinitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7CA672-6F12-1DF7-6011-F767C68F6EA8}|TaskApp.DAL\\TaskApp.DAL.csproj|solutionrelative:taskapp.dal\\migrations\\20260411085137_taskappinitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\UserModel.cs",
+              "RelativeDocumentMoniker": "TaskApp.Model\\UserModel.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\UserModel.cs",
+              "RelativeToolTip": "TaskApp.Model\\UserModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:16:30.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\TaskModel.cs",
+              "RelativeDocumentMoniker": "TaskApp.Model\\TaskModel.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\TaskModel.cs",
+              "RelativeToolTip": "TaskApp.Model\\TaskModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:12:43.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "TaskApp.Model\\CategoryModel.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\CategoryModel.cs",
+              "RelativeToolTip": "TaskApp.Model\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:17:22.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskApplicationContext.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\TaskApplicationContext.cs",
+              "RelativeDocumentMoniker": "TaskApp.DAL\\TaskApplicationContext.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\TaskApplicationContext.cs",
+              "RelativeToolTip": "TaskApp.DAL\\TaskApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:24:49.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskApp.Service\\TaskService.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\TaskService.cs",
+              "RelativeToolTip": "TaskApp.Service\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:09:26.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskAppWebAPI\\Controllers\\TaskController.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskAppWebAPI\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:55:35.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TaskAppWebAPI\\Program.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\Program.cs",
+              "RelativeToolTip": "TaskAppWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:00:35.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskApp.Service.csproj",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\TaskApp.Service.csproj",
+              "RelativeDocumentMoniker": "TaskApp.Service\\TaskApp.Service.csproj",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\TaskApp.Service.csproj",
+              "RelativeToolTip": "TaskApp.Service\\TaskApp.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T06:12:09.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskApp.Model.csproj",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\TaskApp.Model.csproj",
+              "RelativeDocumentMoniker": "TaskApp.Model\\TaskApp.Model.csproj",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\TaskApp.Model.csproj",
+              "RelativeToolTip": "TaskApp.Model\\TaskApp.Model.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T05:22:25.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskApp.Model\\Class1.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Model\\Class1.cs",
+              "RelativeToolTip": "TaskApp.Model\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:10:44.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskAppWebAPI\\appsettings.json",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\appsettings.json",
+              "RelativeToolTip": "TaskAppWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T09:59:16.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskAppWebAPI.csproj",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\TaskAppWebAPI.csproj",
+              "RelativeDocumentMoniker": "TaskAppWebAPI\\TaskAppWebAPI.csproj",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskAppWebAPI\\TaskAppWebAPI.csproj",
+              "RelativeToolTip": "TaskAppWebAPI\\TaskAppWebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T09:58:24.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskApp.DAL.csproj",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\TaskApp.DAL.csproj",
+              "RelativeDocumentMoniker": "TaskApp.DAL\\TaskApp.DAL.csproj",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\TaskApp.DAL.csproj",
+              "RelativeToolTip": "TaskApp.DAL\\TaskApp.DAL.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T05:22:52.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260411085137_TaskAppInitialCreate.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\Migrations\\20260411085137_TaskAppInitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskApp.DAL\\Migrations\\20260411085137_TaskAppInitialCreate.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\Migrations\\20260411085137_TaskAppInitialCreate.cs",
+              "RelativeToolTip": "TaskApp.DAL\\Migrations\\20260411085137_TaskAppInitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T08:51:37.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskApp.Service\\Class1.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.Service\\Class1.cs",
+              "RelativeToolTip": "TaskApp.Service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:11:13.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskApp.DAL\\Class1.cs",
+              "ToolTip": "D:\\C#Programming\\TaskAppWebAPISoln\\TaskApp.DAL\\Class1.cs",
+              "RelativeToolTip": "TaskApp.DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T05:08:36.111Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
