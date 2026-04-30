@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "dgSpecHash": "9Q19iRXmksQ=",
+  "success": true,
+  "projectFilePath": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shira\\.nuget\\packages\\automapper\\13.0.0\\automapper.13.0.0.nupkg.sha512",
+    "C:\\Users\\shira\\.nuget\\packages\\fluentvalidation\\11.8.1\\fluentvalidation.11.8.1.nupkg.sha512",
+    "C:\\Users\\shira\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.8.1\\fluentvalidation.dependencyinjectionextensions.11.8.1.nupkg.sha512",
+    "C:\\Users\\shira\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\shira\\.nuget\\packages\\microsoft.extensions.options\\6.0.0\\microsoft.extensions.options.6.0.0.nupkg.sha512",
+    "C:\\Users\\shira\\.nuget\\packages\\microsoft.extensions.primitives\\6.0.0\\microsoft.extensions.primitives.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 13.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

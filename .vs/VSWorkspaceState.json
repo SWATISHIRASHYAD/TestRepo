@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\GroceryStore.API",
+    "\\GroceryStore.API\\Middleware",
+    "\\GroceryStore.Application",
+    "\\GroceryStore.Domain",
+    "\\GroceryStore.Domain\\Entities",
+    "\\GroceryStore.Domain\\Interfaces",
+    "\\GroceryStore.Infrastructure",
+    "\\GroceryStore.Infrastructure\\Persistence",
+    "\\GroceryStore.Infrastructure\\Repositories"
+  ],
+  "SelectedNode": "\\GroceryStore.API\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

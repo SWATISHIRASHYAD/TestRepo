@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GroceryStore.API/GroceryStore.API.csproj" />
+  <Project Path="GroceryStore.Application/GroceryStore.Application.csproj" />
+  <Project Path="GroceryStore.Domain/GroceryStore.Domain.csproj" />
+  <Project Path="GroceryStore.Infrastructure/GroceryStore.Infrastructure.csproj" />
+  <Project Path="GroceryStore.Tests/GroceryStore.Tests.csproj" />
+</Solution>

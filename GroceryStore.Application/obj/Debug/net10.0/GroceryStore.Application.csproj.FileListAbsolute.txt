@@ -1,0 +1,15 @@
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\bin\Debug\net10.0\GroceryStore.Application.deps.json
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\bin\Debug\net10.0\GroceryStore.Application.dll
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\bin\Debug\net10.0\GroceryStore.Application.pdb
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\bin\Debug\net10.0\GroceryStore.Domain.dll
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\bin\Debug\net10.0\GroceryStore.Domain.pdb
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.csproj.AssemblyReference.cache
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.AssemblyInfoInputs.cache
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.AssemblyInfo.cs
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.csproj.CoreCompileInputs.cache
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryS.4B8C02B3.Up2Date
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.dll
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\refint\GroceryStore.Application.dll
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\GroceryStore.Application.pdb
+D:\AI_ASPCore_CodeGeneration\Grocery_category\GroceryStore.Application\obj\Debug\net10.0\ref\GroceryStore.Application.dll

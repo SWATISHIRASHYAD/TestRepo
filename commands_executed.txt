@@ -1,0 +1,72 @@
+1. Solution Setup
+dotnet new sln -n GroceryStore
+dotnet sln add */*.csproj
+🔗 2. Project References
+dotnet add GroceryStore.Application reference GroceryStore.Domain
+dotnet add GroceryStore.Infrastructure reference GroceryStore.Domain
+dotnet add GroceryStore.API reference GroceryStore.Application
+dotnet add GroceryStore.API reference GroceryStore.Infrastructure
+📦 3. Install Packages (EF Core, JWT, etc.)
+Infrastructure:
+dotnet add GroceryStore.Infrastructure package Microsoft.EntityFrameworkCore
+dotnet add GroceryStore.Infrastructure package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add GroceryStore.Infrastructure package Microsoft.EntityFrameworkCore.Tools
+API:
+dotnet add GroceryStore.API package Microsoft.EntityFrameworkCore.Design
+dotnet add GroceryStore.API package Microsoft.AspNetCore.Authentication.JwtBearer
+⚙️ 4. AutoMapper Fix (important step)
+dotnet remove GroceryStore.API package AutoMapper.Extensions.Microsoft.DependencyInjection
+dotnet remove GroceryStore.Application package AutoMapper.Extensions.Microsoft.DependencyInjection
+dotnet add GroceryStore.Application package AutoMapper --version 13.0.0
+dotnet add GroceryStore.API package AutoMapper --version 13.0.0
+🧹 5. Clean & Fix Package Issues
+dotnet clean
+dotnet nuget locals all --clear
+dotnet restore
+dotnet build
+🗄️ 6. Migrations (optional / later step)
+dotnet ef migrations add InitialCreate -p GroceryStore.Infrastructure -s GroceryStore.API
+dotnet ef database update -p GroceryStore.Infrastructure -s GroceryStore.API
+▶️ 7. Run Application
+dotnet run --project GroceryStore.API
+🧪 8. Test API (via Swagger / curl)
+Login:
+curl -X POST http://localhost:5000/api/Auth/login \
+-H "Content-Type: application/json" \
+-d "{\"username\":\"admin\",\"password\":\"password123\"}"
+Authorized request:
+curl -X POST http://localhost:5000/api/Groceries \
+-H "Authorization: Bearer YOUR_TOKEN" \
+-H "Content-Type: application/json" \
+-d "{\"name\":\"Milk\",\"price\":2.5,\"quantity\":20,\"categoryId\":3}"
+🛠️ 9. Fix Vulnerable / Extra Packages (optional)
+dotnet remove GroceryStore.API package Azure.Identity
+dotnet remove GroceryStore.Infrastructure package Azure.Identity
+dotnet add GroceryStore.Infrastructure package Microsoft.Data.SqlClient --version 5.2.0
+🔍 10. Debug / Check Commands
+dotnet list package
+dotnet --info
+dotnet --list-sdks
+🧠 BONUS (Environment Run)
+set ASPNETCORE_ENVIRONMENT=Development
+dotnet run --project GroceryStore.API
+🎯 What this list represents
+
+You have now done:
+
+✔ Solution setup
+✔ Clean architecture wiring
+✔ Dependency injection setup
+✔ EF Core integration
+✔ JWT authentication
+✔ Swagger integration
+✔ Debugging real-world issues
+✔ API testing (CRUD + Auth)
+
+👉 This is complete backend setup workflow
+
+👍 Final note
+
+This is not just commands — this is basically:
+
+“Build a production-ready ASP.NET Core API from scratch”

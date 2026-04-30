@@ -1,0 +1,330 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Application\\GroceryStore.Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Middleware\\ExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\Middleware\\ExceptionMiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\GroceriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\Controllers\\GroceriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\GroceryStore.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\GroceryStore.API.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\Services\\GroceryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Application\\Services\\GroceryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Domain\\Entities\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Properties\\launchSettings.json||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\Properties\\launchSettings.json||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Tests\\GroceryStore.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Tests\\GroceryStore.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\GroceryStore.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Domain\\GroceryStore.Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Grocery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Domain\\Entities\\Grocery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "GroceryStore.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "GroceryStore.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T05:46:23.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GroceryStore.Application.csproj",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj",
+              "RelativeDocumentMoniker": "GroceryStore.Application\\GroceryStore.Application.csproj",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\GroceryStore.Application.csproj",
+              "RelativeToolTip": "GroceryStore.Application\\GroceryStore.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:43:46.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Program.cs",
+              "RelativeDocumentMoniker": "GroceryStore.API\\Program.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Program.cs",
+              "RelativeToolTip": "GroceryStore.API\\Program.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwH4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:33:10.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroceriesController.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\GroceriesController.cs",
+              "RelativeDocumentMoniker": "GroceryStore.API\\Controllers\\GroceriesController.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\GroceriesController.cs",
+              "RelativeToolTip": "GroceryStore.API\\Controllers\\GroceriesController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:24:37.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GroceryStore.Tests.csproj",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Tests\\GroceryStore.Tests.csproj",
+              "RelativeDocumentMoniker": "GroceryStore.Tests\\GroceryStore.Tests.csproj",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Tests\\GroceryStore.Tests.csproj",
+              "RelativeToolTip": "GroceryStore.Tests\\GroceryStore.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:48:07.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GroceryStore.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GroceryStore.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:24:08.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GroceryService.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\Services\\GroceryService.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Application\\Services\\GroceryService.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Application\\Services\\GroceryService.cs",
+              "RelativeToolTip": "GroceryStore.Application\\Services\\GroceryService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T05:28:26.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GroceryStoreDbContext.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs",
+              "RelativeToolTip": "GroceryStore.Infrastructure\\Persistence\\GroceryStoreDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:30:49.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GroceryStore.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GroceryStore.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T16:02:49.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GroceryStore.API.csproj",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\GroceryStore.API.csproj",
+              "RelativeDocumentMoniker": "GroceryStore.API\\GroceryStore.API.csproj",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\GroceryStore.API.csproj",
+              "RelativeToolTip": "GroceryStore.API\\GroceryStore.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:42:43.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IGroceryRepository.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs",
+              "RelativeToolTip": "GroceryStore.Domain\\Interfaces\\IGroceryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T05:34:00.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "GroceryStore.Domain\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T05:34:15.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Domain\\Entities\\Category.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "GroceryStore.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:31:48.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GroceryStore.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj",
+              "RelativeToolTip": "GroceryStore.Infrastructure\\GroceryStore.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:38:37.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\appsettings.json",
+              "RelativeDocumentMoniker": "GroceryStore.API\\appsettings.json",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.API\\appsettings.json",
+              "RelativeToolTip": "GroceryStore.API\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T12:36:44.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GroceryStore.Domain.csproj",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\GroceryStore.Domain.csproj",
+              "RelativeDocumentMoniker": "GroceryStore.Domain\\GroceryStore.Domain.csproj",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\GroceryStore.Domain.csproj",
+              "RelativeToolTip": "GroceryStore.Domain\\GroceryStore.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T12:44:04.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAADIAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-17T12:34:55.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Grocery.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Grocery.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Domain\\Entities\\Grocery.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Domain\\Entities\\Grocery.cs",
+              "RelativeToolTip": "GroceryStore.Domain\\Entities\\Grocery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:31:38.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\AI_ASPCore_CodeGeneration\\Grocery_category\\GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "GroceryStore.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:28:53.011Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
